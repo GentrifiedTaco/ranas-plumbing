@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  // Must match the project's name in the Cloudflare dashboard
+  "name": "ranas-plumbing",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "ranasplumbing.com", "custom_domain": true },
+    { "pattern": "www.ranasplumbing.com", "custom_domain": true }
+  ]
+}
