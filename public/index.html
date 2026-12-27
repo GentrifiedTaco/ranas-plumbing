@@ -8,7 +8,7 @@
 <meta property="og:type" content="website"><meta property="og:url" content="https://ranasplumbing.com/">
 <meta property="og:title" content="Rana's Plumbing"><meta property="og:description" content="Rana's Plumbing repairs and installs showers, toilets, water heaters, water lines and gas lines across the Los Angeles area. Call or text (323) 474-5690.">
 <meta property="og:image" content="https://ranasplumbing.com/garage.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Plumber","name":"Rana's Plumbing","url":"https://ranasplumbing.com/","telephone":"+1-323-474-5690","image":"https://ranasplumbing.com/garage.jpg","areaServed":"Los Angeles, CA","openingHours":"Mo-Su 07:00-20:00","address":{"@type":"PostalAddress","addressLocality":"Los Angeles","addressRegion":"CA","addressCountry":"US"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Plumber","name":"Rana's Plumbing","url":"https://ranasplumbing.com/","telephone":"+1-323-474-5690","email":"info@ranasplumbing.com","image":"https://ranasplumbing.com/garage.jpg","areaServed":"Los Angeles, CA","openingHours":"Mo-Su 07:00-20:00","address":{"@type":"PostalAddress","addressLocality":"Los Angeles","addressRegion":"CA","addressCountry":"US"}}</script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0b2028);--ink:light-dark(#12303b,#e9f4f6);--soft:light-dark(#d9eff2,#12343f);--line:light-dark(#a9cdd4,#2f5a67);--link:light-dark(#0a5a72,#8fdcec);--blue:#101522;--copper:#c96f3b;--sun:#f8d92b}
@@ -116,16 +116,17 @@ figure{margin:0;display:flex;flex-direction:column;gap:8px}figure img{flex:1;min
 #quote>div{display:grid;gap:16px;align-content:start}form{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 label{display:grid;gap:6px;font-weight:500}form .w{grid-column:1/-1}
 input,select,textarea{width:100%;min-height:50px;padding:11px 13px;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:16px Rubik,sans-serif}
+.ways{display:grid;gap:4px;font-weight:500}.ways a{display:inline-block;padding-block:8px}
 #out{white-space:pre-wrap;background:var(--bg);padding:16px;border-radius:8px;overflow-wrap:anywhere}#done{display:grid;gap:14px}#done[hidden]{display:none}
 @media(max-width:760px){#quote{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="quote"><div><h2>Request a quote by text</h2><p>Fill this in and we'll write the message for you. Send it from your phone to (323) 474-5690, and add a photo if you have one.</p></div>
+<section class="band" id="quote"><div><h2>Request a quote</h2><p>Fill this in and we'll write the message for you. Then send it by text or email, and add a photo if you have one.</p><p class="ways"><span>Text or call <a href="tel:+13234745690">(323) 474-5690</a></span><span>Email <a href="mailto:info@ranasplumbing.com">info@ranasplumbing.com</a></span></p></div>
 <form id="f"><label for="who">Your name<input id="who" autocomplete="name" required></label>
 <label for="area">Neighborhood or ZIP<input id="area" required></label>
 <label class="w" for="job">What needs work?<select id="job"><option>Leak</option><option>Shower</option><option>Toilet</option><option>Water heater</option><option>Water line or pressure</option><option>Gas line</option><option>Drain</option><option>Sink or disposal</option><option>Water filtration</option><option>Inspection</option><option>Something else</option></select></label>
 <label class="w" for="info">What's happening?<textarea id="info" rows="4" required></textarea></label>
-<button class="btn w">Write my text message</button>
-<div class="w" id="done" hidden aria-live="polite"><strong>Your message is ready to send</strong><div id="out"></div><div class="row"><a class="btn" id="sms" href="#quote">Open in messages</a><button type="button" class="btn alt" id="copy">Copy message</button></div></div></form></section>
+<button class="btn w">Write my message</button>
+<div class="w" id="done" hidden aria-live="polite"><strong>Your message is ready to send</strong><div id="out"></div><div class="row"><a class="btn" id="sms" href="#quote">Send by text</a><a class="btn" id="mail" href="#quote">Send by email</a><button type="button" class="btn alt" id="copy">Copy message</button></div></div></form></section>
 
 <style>
 #hours{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:36px 56px}
@@ -135,13 +136,13 @@ footer{background:var(--blue);color:#fff;display:flex;flex-wrap:wrap;gap:12px 40
 <section class="band" id="hours"><div><h2>Hours</h2><p class="big">Every day<br>7 am to 8 pm</p><p>Monday through Sunday</p></div>
 <div><h2>Where we work</h2><p class="big">The Los Angeles area</p><p>Not sure if you're in range? Text us your ZIP code.</p></div>
 <div><h2>Reviews</h2><p>See what customers have posted, or add your own after a job.</p><p><a href="https://maps.google.com/maps?cid=4899482771705139139">Rana's Plumbing on Google</a></p></div></section>
-<footer class="band" style="padding-block:32px"><span class="logo"><img src="frog.png" alt=""><img src="wordmark-name.png" alt="Rana's Plumbing"></span><a href="tel:+13234745690">(323) 474-5690</a><span>California contractor license #1148315</span></footer>
+<footer class="band" style="padding-block:32px"><span class="logo"><img src="frog.png" alt=""><img src="wordmark-name.png" alt="Rana's Plumbing"></span><a href="tel:+13234745690">(323) 474-5690</a><a href="mailto:info@ranasplumbing.com">info@ranasplumbing.com</a><span>California contractor license #1148315</span></footer>
 
 <script>{
 const $=i=>document.getElementById(i);
 $('f').addEventListener('submit',e=>{e.preventDefault();
 const m=`Hi, this is ${$('who').value.trim()} in ${$('area').value.trim()}. I'd like a quote.\nJob: ${$('job').value}\n${$('info').value.trim()}`;
-$('out').textContent=m;$('sms').href='sms:+13234745690?&body='+encodeURIComponent(m);$('done').hidden=false;$('copy').textContent='Copy message'});
+$('out').textContent=m;$('sms').href='sms:+13234745690?&body='+encodeURIComponent(m);$('mail').href='mailto:info@ranasplumbing.com?subject='+encodeURIComponent('Quote request: '+$('job').value)+'&body='+encodeURIComponent(m.replace(/\n/g,'\r\n'));$('done').hidden=false;$('copy').textContent='Copy message'});
 $('f').addEventListener('input',()=>{$('done').hidden=true});
 $('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('out').textContent);$('copy').textContent='Copied'}catch{$('copy').textContent='Select the text above to copy'}});
 }</script>
